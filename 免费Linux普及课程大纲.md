@@ -75,6 +75,6 @@
 
 [课程GIT网址：https://github.com/itdl/linuxfree](https://github.com/itdl/linuxfree)
 
-[课程大纲:]()
+[课程大纲:](https://github.com/itdl/linuxfree/wiki/%E5%85%8D%E8%B4%B9Linux%E6%99%AE%E5%8F%8A%E8%AF%BE%E7%A8%8B%E5%A4%A7%E7%BA%B2)
 
 
