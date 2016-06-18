@@ -11,44 +11,51 @@
 
 ==============================================================
 
+第一次课 max
+
 ## 1. Linux历史
 ####   1.1 Linux历史
 ####   1.2 Linux众多发行版
 ####   1.3 Linux使用领域
 
 ## 2. Linux安装
-####   2.1 Linux发行版安装
+####   2.1 虚拟机使用
+####   2.2 Linux发行版安装
 
 ## 3. Linux启动和关闭
-####   3.1 GRUB
-####   3.2 Systemd加载过程
-####   3.3 启动和关闭服务
-####   3.4 关闭和重启命令
+####   3.1 启动和关闭服务
+####   3.2 关闭和重启命令
+
+
+第二次课
 
 ## 4. Linux用户管理
 ####   4.1 用户和组
 ####   4.2 添加和删除用户，组
-####   4.3 /etc/passwd 和/etc/shadow
+####   4.3 /etc/passwd 和/etc/shadow, /etc/group
 
 ## 5. Linux文件系统
 ####   5.1 文件操作命令
 ####   5.2 文件系统类型
 ####   5.3 挂载/卸载文件系统
 
-## 6. Linux软件安装管理
-####   6.1 包管理器
-####   6.2 二进制安装
-####   6.3 源代码安装
 
-## 7. Linux常用命令
-####   7.1 CPU/Memory/Disk监控
-####   7.2 Bash及环境变量
-####   7.3 Which
-####   7.4 find
-####   7.5 grep
-####   7.6 man
-####   7.7 cat, head, tail
-####   7.8 vi
+## 6. Linux常用命令
+####   6.1 CPU/Memory/Disk监控
+####   6.2 Bash及环境变量
+####   6.3 Which
+####   6.4 find
+####   6.5 grep
+####   6.6 man
+####   6.7 cat, head, tail
+####   6.8 vi
+
+
+第三次课
+
+## 7. Linux软件安装管理
+####   7.1 包管理器
+
 
 ## 8. Linux网络管理
 ####   8.1 IP/MASK网络设置
@@ -57,20 +64,25 @@
 ## 9. Linux日志管理
 ####   9.1 systemd-loging
 
+
+第四次课   hammfall
+
 ## 10. Linux定时任务
 ####    10.1 crond
+####    10.2 at
 
 ## 11. SSH
 ####    11.1 sshd
 ####    11.2 无密码登录
 
-## 12. Shell编程
 
-## 13. Httpd
+第五次课
 
-## 14. Tomcat
+## 12. Httpd
 
-## 15. Mysql
+## 13. Tomcat
+
+## 14. Mysql
 
 
 [课程GIT网址：https://github.com/itdl/linuxfree](https://github.com/itdl/linuxfree)
